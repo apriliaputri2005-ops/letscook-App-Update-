@@ -1,6 +1,6 @@
-# Let's Cook 🍳
+# Let's Cook 
 
-### 📝 Identitas Pengembang (Tugas UTS)
+### Identitas Pengembang (Tugas UTS)
 * **Nama:** Alfarizki Aprilia Putri
 * **NIM:** 312410455
 * **Universitas:** Universitas Pelita Bangsa
@@ -8,14 +8,14 @@
 
 ---
 
-## 📖 Deskripsi Aplikasi
+##  Deskripsi Aplikasi
 Let's Cook adalah aplikasi mobile berbasis Android yang dirancang khusus untuk melestarikan dan memperkenalkan kekayaan kuliner khas **Jawa Tengah**. Aplikasi ini berfungsi sebagai buku resep digital interaktif yang memudahkan pengguna, baik pemula maupun pencinta kuliner, untuk menjelajahi, menyimpan, dan mengelola resep masakan tradisional dengan mudah.
 
 Aplikasi ini dikembangkan menggunakan **Android Studio** dan mengimplementasikan sistem manajemen data **CRUD (Create, Read, Update, Delete)** secara penuh.
 
 ---
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
 Aplikasi Let's Cook dilengkapi dengan 5 fitur utama yang dirancang untuk memberikan pengalaman pengguna (UX) yang optimal:
 
@@ -43,19 +43,19 @@ Aplikasi Let's Cook dilengkapi dengan 5 fitur utama yang dirancang untuk memberi
 
 ---
 
-## 🛠️ Teknologi & Arsitektur
+## Teknologi & Arsitektur
 
 * **IDE:** Android Studio
-* **Bahasa Pemrograman:** Java / Kotlin *(Pilih salah satu sesuai yang digunakan)*
-* **Database:** SQLite / Room / Firebase *(Sesuaikan dengan database yang dipakai)*
+* **Bahasa Pemrograman:** Java 
+* **Database:** Firebase 
 
 ---
 
-## 📸 Tangkapan Layar (Screenshots)
+## Tangkapan Layar (Screenshots)
 
 | Tampilan Utama | Fitur Pencarian | Resep Favorit | Detail & CRUD |
 | :---: | :---: | :---: | :---: |
-| `[Belum Ada Gambar]` | `[Belum Ada Gambar]` | `[Belum Ada Gambar]` | `[Belum Ada Gambar]` |
+| ![foto](https://github.com/apriliaputri2005-ops/letscook-App-Update-/blob/1ed1de6bb5d36061c3033ed7ce31d41d8c2d329b/Daftar%20Resep.jpg) | ![foto](https://github.com/apriliaputri2005-ops/letscook-App-Update-/blob/1ed1de6bb5d36061c3033ed7ce31d41d8c2d329b/Fitur%20Search.jpg) | ![foto](https://github.com/apriliaputri2005-ops/letscook-App-Update-/blob/1ed1de6bb5d36061c3033ed7ce31d41d8c2d329b/Favorite%20Resep.jpg) | ![foto](https://github.com/apriliaputri2005-ops/letscook-App-Update-/blob/1ed1de6bb5d36061c3033ed7ce31d41d8c2d329b/Detail%20Resep.jpg) |
 
 ---
 
