@@ -64,3 +64,8 @@ Aplikasi Let's Cook dilengkapi dengan 5 fitur utama yang dirancang untuk memberi
 1. **Clone Repositori Ini**
 ```bash
    git clone [https://github.com/apriliaputri2005-ops/lets-cook.git](https://github.com/apriliaputri2005-ops/lets-cook.git)
+```
+
+## CLICK UP
+![foto](https://github.com/apriliaputri2005-ops/letscook-App-Update-/blob/d463ba682a7d3570f8cd8cd02247074e0fc4c9a2/click%20up.png)
+
